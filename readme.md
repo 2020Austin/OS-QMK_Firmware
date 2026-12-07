@@ -1,5 +1,21 @@
 # Quantum Mechanical Keyboard Firmware
 
+## Personal Keychron Q3 keymaps
+
+The source of truth for this fork's Q3 ANSI knob keymaps is
+[`keyboards/keychron/q3/ansi_encoder/keymaps/`](keyboards/keychron/q3/ansi_encoder/keymaps/).
+Edit keymaps there; the duplicate root-level `custom*` folders have been removed,
+and `scanTest` now lives alongside the other keymaps.
+
+Build a named keymap from the repository root after setting up QMK:
+
+```sh
+qmk compile -kb keychron/q3/ansi_encoder -km <keymap_name>
+```
+
+The keymap name is its directory name, such as `custom6.4` or `deploy_20250922v3`.
+Older versions remain in the keymaps directory for reference.
+
 [![Current Version](https://img.shields.io/github/tag/qmk/qmk_firmware.svg)](https://github.com/qmk/qmk_firmware/tags)
 [![Discord](https://img.shields.io/discord/440868230475677696.svg)](https://discord.gg/qmk)
 [![Docs Status](https://img.shields.io/badge/docs-ready-orange.svg)](https://docs.qmk.fm)
