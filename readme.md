@@ -16,6 +16,9 @@ qmk compile -kb keychron/q3/ansi_encoder -km <keymap_name>
 The keymap name is its directory name, such as `custom6.4` or `deploy_20250922v3`.
 Older versions remain in the keymaps directory for reference.
 
+See [AGENTS.md](AGENTS.md) for the verified inspection, backup, build, flashing,
+and recovery workflow, including the read-only VIA inspection helper.
+
 [![Current Version](https://img.shields.io/github/tag/qmk/qmk_firmware.svg)](https://github.com/qmk/qmk_firmware/tags)
 [![Discord](https://img.shields.io/discord/440868230475677696.svg)](https://discord.gg/qmk)
 [![Docs Status](https://img.shields.io/badge/docs-ready-orange.svg)](https://docs.qmk.fm)

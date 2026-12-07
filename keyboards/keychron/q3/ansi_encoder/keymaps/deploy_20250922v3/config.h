@@ -15,6 +15,9 @@
  */
 
 
+// Keep all six deployment layers available to VIA.
+#define DYNAMIC_KEYMAP_LAYER_COUNT 6
+
 /* Change USB Polling Rate to 1000hz and a larger keys per scan for elite gaming*/
 #define USB_POLLING_INTERVAL_MS 1
 
